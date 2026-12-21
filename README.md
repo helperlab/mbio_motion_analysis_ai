@@ -72,12 +72,3 @@ ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google
 <details>
 <summary><strong>교육자용 자료 안내</strong></summary>
 
-교육자용 폴더에는 풀이와 실행 참고 자료가 있습니다. 강사는 수업 전에 환경·ZIP·Drive 저장을 확인하고, 학습 시간을 고려해 사전 실행 결과를 준비하세요.
-
-- [1차시 교육자용](./%EA%B5%90%EC%9C%A1%EC%9E%90%EC%9A%A9/1%EC%B0%A8%EC%8B%9C)
-- [2차시 교육자용](./%EA%B5%90%EC%9C%A1%EC%9E%90%EC%9A%A9/2%EC%B0%A8%EC%8B%9C)
-- [3차시 교육자용](./%EA%B5%90%EC%9C%A1%EC%9E%90%EC%9A%A9/3%EC%B0%A8%EC%8B%9C)
-- [4차시 교육자용](./%EA%B5%90%EC%9C%A1%EC%9E%90%EC%9A%A9/4%EC%B0%A8%EC%8B%9C)
-
-</details>
-
