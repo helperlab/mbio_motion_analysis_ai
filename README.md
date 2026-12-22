@@ -33,6 +33,10 @@
 
 ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google Drive에 업로드한 다음 노트북에서 경로를 지정합니다. 2·3차시도 해당 차시의 ZIP을 준비하세요.
 
+## 1차시 파일 오류 및 참석 못 하신 분 용 1차시 파일 
+https://drive.google.com/drive/folders/1_v_ITwObUIO6x7cBQoKaLZbBhpBDmCYe?usp=drive_link
+
+
 ## 실습은 이렇게 진행합니다
 
 - **제공 셀**을 실행해 환경과 자료를 준비합니다.
