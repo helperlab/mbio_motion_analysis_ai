@@ -36,6 +36,8 @@ ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google
 ## 1차시 파일 오류 및 참석 못 하신 분 용 1차시 파일 
 https://drive.google.com/drive/folders/1_v_ITwObUIO6x7cBQoKaLZbBhpBDmCYe?usp=drive_link
 
+해당 파일 다운후 압축 해제 후 본인 드라이브에 업로드 해야 2차시에서 사용 가능합니다. 
+
 
 ## 실습은 이렇게 진행합니다
 
