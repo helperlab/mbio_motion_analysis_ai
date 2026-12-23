@@ -9,6 +9,12 @@
 
 [학생용 자료](./%ED%95%99%EC%83%9D%EC%9A%A9)
 
+능동학습 논문 리스트
+
+1. Deep Temporal Clustering of Pathological Gait Recovery Patterns in Post-Stroke Patients Using Joint-Angle Trajectories: A Longitudinal Study
+2. Deep Temporal Clustering of Pathological Gait Patterns in Post-Stroke Patients Using Joint Angle Trajectories: A Cross-Sectional Study
+3. GaitEncoder: A Foundation Model of Gait Kinematics for Diverse Clinical Applications and Pathologies
+
 ---
 
 ## 처음 참여하셨나요?
