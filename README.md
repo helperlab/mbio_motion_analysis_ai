@@ -35,7 +35,7 @@ ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google
 
 ## 4차시 논문 능동학습
 
-4차시에는 결과를 제출하기 전에 아래 논문 중 1편을 골라 AI와 질문·답변 방식으로 학습합니다. [능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md)을 복사해 ChatGPT 또는 Claude 새 대화에 붙여 넣고, 논문 PDF를 첨부한 뒤 시작합니다. 사전 읽기 10분과 능동학습 약 35분이 걸리며, 자세한 순서는 4차시 노트북에 있습니다.
+4차시에는 결과를 제출하기 전에 아래 논문 중 1편을 골라 AI와 질문·답변 방식으로 학습합니다. [능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md)을 복사해 ChatGPT 또는 Claude 새 대화에 붙여 넣고, 논문 PDF를 첨부한 뒤 시작합니다. 30분 정도 걸리며, 자세한 순서는 4차시 노트북에 있습니다.
 
 1. Deep Temporal Clustering of Pathological Gait Recovery Patterns in Post-Stroke Patients Using Joint-Angle Trajectories: A Longitudinal Study
 2. Deep Temporal Clustering of Pathological Gait Patterns in Post-Stroke Patients Using Joint Angle Trajectories: A Cross-Sectional Study
