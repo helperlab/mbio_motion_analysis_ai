@@ -9,12 +9,6 @@
 
 [학생용 자료](./%ED%95%99%EC%83%9D%EC%9A%A9)
 
-능동학습 논문 리스트
-
-1. Deep Temporal Clustering of Pathological Gait Recovery Patterns in Post-Stroke Patients Using Joint-Angle Trajectories: A Longitudinal Study
-2. Deep Temporal Clustering of Pathological Gait Patterns in Post-Stroke Patients Using Joint Angle Trajectories: A Cross-Sectional Study
-3. GaitEncoder: A Foundation Model of Gait Kinematics for Diverse Clinical Applications and Pathologies
-
 ---
 
 ## 처음 참여하셨나요?
@@ -35,9 +29,17 @@
 | 1차시 | MAT 읽기·채널 선택·재표본화·TimeVAE·Optuna | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/helperlab/mbio_motion_analysis_ai/blob/main/%ED%95%99%EC%83%9D%EC%9A%A9/1%EC%B0%A8%EC%8B%9C/01_%ED%95%99%EC%83%9D%EC%9A%A9_%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%A0%84%EC%B2%98%EB%A6%AC_TimeVAE_Optuna.ipynb) | [ZIP 다운로드](https://raw.githubusercontent.com/helperlab/mbio_motion_analysis_ai/main/%ED%95%99%EC%83%9D%EC%9A%A9/1%EC%B0%A8%EC%8B%9C/education_student_assets.zip) |
 | 2차시 | 로우패스·UMAP·t-SNE·DTC 군집화 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/helperlab/mbio_motion_analysis_ai/blob/main/%ED%95%99%EC%83%9D%EC%9A%A9/2%EC%B0%A8%EC%8B%9C/02_%ED%95%99%EC%83%9D%EC%9A%A9_%EB%A1%9C%EC%9A%B0%ED%8C%A8%EC%8A%A4_%EC%A6%9D%EA%B0%95%EB%B6%84%EC%84%9D_DTC.ipynb) | [ZIP 다운로드](https://raw.githubusercontent.com/helperlab/mbio_motion_analysis_ai/main/%ED%95%99%EC%83%9D%EC%9A%A9/2%EC%B0%A8%EC%8B%9C/education_day2_assets.zip) |
 | 3차시 | 군집 구성·평균 궤적·정상 참조 비교 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/helperlab/mbio_motion_analysis_ai/blob/main/%ED%95%99%EC%83%9D%EC%9A%A9/3%EC%B0%A8%EC%8B%9C/03_%ED%95%99%EC%83%9D%EC%9A%A9_%EA%B5%B0%EC%A7%91%ED%95%B4%EC%84%9D_%EC%A0%95%EC%83%81%EC%B0%B8%EC%A1%B0%EB%B9%84%EA%B5%90.ipynb) | [ZIP 다운로드](https://raw.githubusercontent.com/helperlab/mbio_motion_analysis_ai/main/%ED%95%99%EC%83%9D%EC%9A%A9/3%EC%B0%A8%EC%8B%9C/education_day3_assets.zip) |
-| 4차시 | 미니프로젝트·결과 정리·제출 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/helperlab/mbio_motion_analysis_ai/blob/main/%ED%95%99%EC%83%9D%EC%9A%A9/4%EC%B0%A8%EC%8B%9C/04_%ED%95%99%EC%83%9D%EC%9A%A9_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%A0%9C%EC%B6%9C%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) | 앞선 차시 결과 활용 |
+| 4차시 | 미니프로젝트·결과 정리·논문 능동학습·제출 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/helperlab/mbio_motion_analysis_ai/blob/main/%ED%95%99%EC%83%9D%EC%9A%A9/4%EC%B0%A8%EC%8B%9C/04_%ED%95%99%EC%83%9D%EC%9A%A9_%EB%AF%B8%EB%8B%88%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%A0%9C%EC%B6%9C%EA%B0%80%EC%9D%B4%EB%93%9C.ipynb) | 앞선 차시 결과 · [능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md) · 논문 PDF |
 
 ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google Drive에 업로드한 다음 노트북에서 경로를 지정합니다. 2·3차시도 해당 차시의 ZIP을 준비하세요.
+
+## 4차시 논문 능동학습
+
+4차시에는 결과를 제출하기 전에 아래 논문 중 1편을 골라 AI와 질문·답변 방식으로 학습합니다. [능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md)을 복사해 ChatGPT 또는 Claude 새 대화에 붙여 넣고, 논문 PDF를 첨부한 뒤 시작합니다. 사전 읽기 10분과 능동학습 약 35분이 걸리며, 자세한 순서는 4차시 노트북에 있습니다.
+
+1. Deep Temporal Clustering of Pathological Gait Recovery Patterns in Post-Stroke Patients Using Joint-Angle Trajectories: A Longitudinal Study
+2. Deep Temporal Clustering of Pathological Gait Patterns in Post-Stroke Patients Using Joint Angle Trajectories: A Cross-Sectional Study
+3. GaitEncoder: A Foundation Model of Gait Kinematics for Diverse Clinical Applications and Pathologies
 
 ## 1차시 파일 오류 및 참석 못 하신 분 용 1차시 파일 
 https://drive.google.com/drive/folders/1_v_ITwObUIO6x7cBQoKaLZbBhpBDmCYe?usp=drive_link
