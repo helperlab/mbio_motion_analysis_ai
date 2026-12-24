@@ -40,19 +40,14 @@
 
 ZIP 링크는 파일을 받는 용도입니다. 다운로드한 파일을 Google Drive에 업로드한 다음 노트북에서 경로를 지정합니다. 2·3차시도 해당 차시의 ZIP을 준비하세요.
 
-## 4차시 논문 능동학습
+## 논문 능동학습
 
-4차시에는 결과를 제출하기 전에 아래 논문 중 1편을 골라 AI와 질문·답변 방식으로 학습합니다. [능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md)을 복사해 ChatGPT 또는 Claude 새 대화에 붙여 넣고, 논문 PDF를 첨부한 뒤 시작합니다. 30분 정도 걸리며, 자세한 순서는 4차시 노트북에 있습니다.
+매 차시마다 AI 와 함께 논문 학습을 합니다.
+[능동학습 지침](./Adaptive_Active_Material_Learning_Prompt.md)을 복사해 ChatGPT 또는 Claude 새 대화에 붙여 넣고, 논문 PDF를 첨부한 뒤 시작합니다. 30분 정도 걸립니다.
 
 1. Deep Temporal Clustering of Pathological Gait Recovery Patterns in Post-Stroke Patients Using Joint-Angle Trajectories: A Longitudinal Study
 2. Deep Temporal Clustering of Pathological Gait Patterns in Post-Stroke Patients Using Joint Angle Trajectories: A Cross-Sectional Study
 3. GaitEncoder: A Foundation Model of Gait Kinematics for Diverse Clinical Applications and Pathologies
-
-## 1차시 파일 오류 및 참석 못 하신 분 용 1차시 파일 
-https://drive.google.com/drive/folders/1_v_ITwObUIO6x7cBQoKaLZbBhpBDmCYe?usp=drive_link
-
-해당 파일 다운후 압축 해제 후 본인 드라이브에 업로드 해야 2차시에서 사용 가능합니다. 
-
 
 ## 실습은 이렇게 진행합니다
 
